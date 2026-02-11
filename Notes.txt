@@ -1,0 +1,9 @@
+NOTE FOR EVALUATING RESULTS
+
+The sample will print from RIGHT to LEFT (from the viewer's standpoint)
+
+That means the lower/start end of the range will be on the RIGHT when looking at the TOP of the print, and on the LEFT when looking at the BOTTOM
+
+Be sure to label the sample BEFORE removing it from the build plate to ensure the directions don't get mixed up
+
+The samples is 160mm in both dimensions
